@@ -11,7 +11,9 @@
   <img src="Anti-Aim/Images/ImGUIMenu.png" width="600" alt="Console menu">
 </p>
 
-<video src="[https://github.com](https://github.com/SweatyHutJr/Anti-Aim/blob/master/Anti-Aim/Images/MedalTVCounterStrike220261129140542555-trim-1795979332614.mp4)" controls width="600"></video>
+<video src="https://githubusercontent.com" controls width="600"></video>
+
+
 
 # CS2 Internal
 
