@@ -11,6 +11,7 @@
   <img src="Anti-Aim/Images/ImGUIMenu.png" width="600" alt="Console menu">
 </p>
 
+<video src="Anti-Aim/Images/MedalTVCounterStrike220261129140542555-trim-1795979332614.mp4" controls width="600"></video>
 # CS2 Internal
 
 A fully-featured internal cheat for Counter-Strike 2, written in C++ and rendered
