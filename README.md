@@ -54,11 +54,11 @@ exactly over the game with no manual positioning.
 - Hold **SPACE** to auto-bhop
 
 
-# Third Person
+### Third Person
 - Selectable activation key
 - FOV Slider
 
-# FOV Changer
+### FOV Changer
 - Customizable FOV from 50-200
 
 ### Live ImGUI Menu
