@@ -83,24 +83,6 @@ exactly over the game with no manual positioning.
 - **Graceful teardown:** on F11 or DLL unload, ImGui, D3D11, the overlay window,
   the window class, and the console are all released in order.
 
-## Controls
-
-| Key        | Action                          |
-|------------|---------------------------------|
-| F1         | ESP on/off                      |
-| F2         | Team check on/off               |
-| F3         | Triggerbot on/off               |
-| F4         | Aimbot on/off                   |
-| F5         | Bunnyhop on/off                 |
-| `[`        | Decrease FOV                    |
-| `]`        | Increase FOV                    |
-| `-`        | Decrease aimbot smoothing       |
-| `+`        | Increase aimbot smoothing       |
-| **RMB**    | Hold to aimbot                  |
-| **LMB**    | Fire / shoot                    |
-| **SPACE**  | Hold to bunnyhop                |
-| F11        | Exit cheat                      |
-
 ## Build
 
 - Visual Studio 2022 (x64)
