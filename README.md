@@ -40,7 +40,7 @@ exactly over the game with no manual positioning.
 ### Aimbot
 - Adjustable FOV (visualized as a circle on screen)
 - Adjustable smoothing (1.0 = instant, 15.0 = very slow)
-- Hold **RMB** to activate
+- Selectable activation key
 - Targets nearest player to crosshair within FOV
 - Uses cached bone positions for aim point
 - Only works if the player is spotted by another player, preventing locking on through walls
@@ -48,18 +48,18 @@ exactly over the game with no manual positioning.
 ### Triggerbot
 - Auto-fires when crosshair is on an enemy
 - Respects team check
-- Toggle via F3
+- Adjustable timing
 
 ### Bunnyhop
 - Hold **SPACE** to auto-bhop
-- Toggle via F5
 
-## RCS Anti-Recoil (Broken Currently)
 
-## Anti-Aim
-- Spin, turn around, and jitter options
-- Manually adjust spin
-- Manually Adjust Yaw + Pitch
+# Third Person
+- Selectable activation key
+- FOV Slider
+
+# FOV Changer
+- Customizable FOV from 50-200
 
 ### Live ImGUI Menu
 - Toggle menu with INSERT key
